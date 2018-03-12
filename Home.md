@@ -3,7 +3,7 @@ Welcome to the projekt wiki!
   <li>A</li>
   <li>B
     <ul>
-      <li>B1</li>
+      <li>Klementyna</li>
       <li>B2</li>
       <li>B3</li>
     </ul>
